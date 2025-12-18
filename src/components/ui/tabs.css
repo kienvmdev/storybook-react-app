@@ -1,0 +1,28 @@
+.rw-tabs {
+  display: inline-flex;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid var(--rw-border);
+  border-radius: 999px;
+  background: var(--rw-surface-2);
+}
+
+.rw-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--rw-muted);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.rw-tab--active {
+  background: var(--rw-surface);
+  color: var(--rw-fg);
+  border: 1px solid var(--rw-border);
+}
+
+

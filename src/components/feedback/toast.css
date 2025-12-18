@@ -1,0 +1,42 @@
+.rw-toasts {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  gap: 10px;
+  z-index: 60;
+  width: min(360px, calc(100vw - 24px));
+}
+
+.rw-toast {
+  border-radius: 14px;
+  border: 1px solid var(--rw-border);
+  background: var(--rw-surface);
+  box-shadow: var(--rw-shadow);
+  padding: 12px 14px;
+}
+
+.rw-toast__title {
+  font-weight: 900;
+}
+
+.rw-toast__msg {
+  margin-top: 4px;
+  color: var(--rw-muted);
+  font-size: 13px;
+}
+
+.rw-toast--success {
+  border-color: rgba(22, 163, 74, 0.25);
+}
+.rw-toast--warning {
+  border-color: rgba(245, 158, 11, 0.3);
+}
+.rw-toast--danger {
+  border-color: rgba(220, 38, 38, 0.28);
+}
+.rw-toast--info {
+  border-color: rgba(37, 99, 235, 0.25);
+}
+
+
